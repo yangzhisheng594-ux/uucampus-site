@@ -12,18 +12,17 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="友友校园 UUCAMPUS">
 <meta property="og:url" content="https://uucampus.site">
-<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf">
+<meta property="og:image" content="https://uucampus.site/uu-logo.png">
 <meta property="og:image:alt" content="友友校园 UU校园">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://uucampus.site/">
-<link rel="preload" as="image" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" type="image/webp">
-<link rel="icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf">
-<link rel="apple-touch-icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf">
-<link rel="preconnect" href="https://fontsapi.zeoseven.com" crossorigin>
-<link rel="preconnect" href="https://media.doubao.com">
-<link rel="stylesheet" href="https://fontsapi.zeoseven.com/116/main/result.css">
+<link rel="preload" as="image" href="./uu-mascot.webp" type="image/webp">
+<link rel="preload" as="font" href="./uu-f-70813013.woff2" type="font/woff2" crossorigin>
+<link rel="icon" href="./uu-logo.png">
+<link rel="apple-touch-icon" href="./uu-logo.png">
+<link rel="stylesheet" href="./uu-font.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"友友校园","alternateName":["UUCAMPUS","UU校园"],"url":"https://uucampus.site/","logo":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf","description":"专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。"}
+{"@context":"https://schema.org","@type":"Organization","name":"友友校园","alternateName":["UUCAMPUS","UU校园"],"url":"https://uucampus.site/","logo":"https://uucampus.site/uu-logo.png","description":"专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。"}
 </script>
 <style>
 /* 友友校园官网 v13 · 黄色主调 + 集团门户（多视图）
@@ -236,6 +235,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 .detail__lead{font-size:clamp(17px,1.5vw,20px);line-height:1.8;color:var(--ink);max-width:34em}
 .shot{margin:22px 0 4px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .shot[hidden]{display:none}
+.shot img[hidden]{display:none}
 .shot img{width:min(100%,286px);height:auto;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .shot figcaption{font-size:12.5px;color:var(--ink2)}
 .detail h2{margin-top:clamp(26px,3vw,38px);font-size:clamp(21px,2vw,26px)}
@@ -284,6 +284,11 @@ a.bizrow:focus-visible{background:var(--butter)}
 .dl__meta span{white-space:nowrap}
 .dl__note a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-dark);transition:text-decoration-color .2s}
 .dl__note a:hover{text-decoration-color:var(--red)}
+.dl__hash{margin-top:12px;font-size:12.5px;color:var(--ink2);line-height:1.7}
+.dl__hash summary{cursor:pointer;font-weight:700;color:var(--ink);width:fit-content}
+.dl__hash summary:hover{color:var(--red)}
+.dl__hash p{margin-top:6px;word-break:break-all}
+.dl__hash code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--ink)}
 .dl__tips{background:var(--paper);border-radius:20px;padding:22px 24px 20px;box-shadow:var(--shadow);min-width:min(100%,300px);max-width:340px}
 .dl__tips b{display:block;font-size:14.5px;font-weight:800;margin-bottom:8px}
 .dl__tips li{position:relative;padding-left:15px;font-size:13px;line-height:1.75;color:var(--ink2)}
@@ -345,6 +350,11 @@ a.bizrow:focus-visible{background:var(--butter)}
 .footer .footer__hint{margin-top:12px;font-size:11px;line-height:1.65;color:rgba(108,97,93,.58);max-width:17em}
 .footer__about{margin-top:12px;font-size:13px;color:var(--ink2);line-height:1.7;max-width:24em}
 .footer__legal{margin-top:26px;border-top:1px solid var(--line);padding:14px 0 18px;display:flex;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2)}
+.toTop{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--line-dark);box-shadow:var(--shadow);color:var(--ink);display:grid;place-items:center;cursor:pointer;z-index:50;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,background .18s,color .18s,border-color .18s}
+.toTop.is-on{opacity:1;visibility:visible;transform:none}
+.toTop:hover{background:var(--red);border-color:var(--red);color:var(--paper)}
+.toTop:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.toTop svg{width:18px;height:18px;display:block}
 
 /* ---------- 二维码放大 ---------- */
 .qr__img{cursor:zoom-in;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
@@ -475,7 +485,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 <header class="header">
   <div class="wrap nav">
     <a class="brand" href="#/home" aria-label="友友校园首页">
-      <img class="brand__logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf" alt="友友校园">
+      <img class="brand__logo" src="./uu-logo.png" alt="友友校园">
       <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
     </a>
     <ul class="menu">
@@ -525,7 +535,7 @@ a.bizrow:focus-visible{background:var(--butter)}
         </div>
       </div>
       <div class="heroArt">
-        <img class="heroArt__mascot" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园" decoding="async" fetchpriority="high">
+        <img class="heroArt__mascot" src="./uu-mascot.webp" alt="UU校园" decoding="async" fetchpriority="high">
         <div class="stage" id="stage">
         <button class="stage__reset" type="button" aria-label="复位">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
@@ -669,7 +679,7 @@ a.bizrow:focus-visible{background:var(--butter)}
       </div>
       <div>
         <div class="about-logo">
-          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园品牌形象" loading="lazy" decoding="async">
+          <img src="./uu-mascot.webp" alt="UU校园品牌形象" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
@@ -771,7 +781,11 @@ a.bizrow:focus-visible{background:var(--butter)}
     <div class="wrap detail__grid">
       <div>
         <p class="detail__lead" id="dDesc"></p>
-        <figure class="shot" id="dShot" hidden></figure>
+        <figure class="shot" id="dShot" hidden>
+          <img id="dShotShejie" src="./uu-shejie.png" alt="友友舍洁小程序首页截图" loading="lazy" decoding="async" hidden>
+          <img id="dShotYouxiao" src="./uu-youxiao.png" alt="狮山U校通公众号主页截图" loading="lazy" decoding="async" hidden>
+          <figcaption id="dShotCap"></figcaption>
+        </figure>
         <h2>做什么</h2>
         <ul class="pts" id="dPts"></ul>
         <h2>当前进展</h2>
@@ -855,7 +869,7 @@ a.bizrow:focus-visible{background:var(--butter)}
      ============================================================ -->
 <main id="view-join" class="view">
   <section class="joinhero">
-    <img class="joinhero__bg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园" loading="lazy" decoding="async">
+    <img class="joinhero__bg" src="./uu-mascot.webp" alt="UU校园" loading="lazy" decoding="async">
     <div class="wrap joinhero__in">
       <div class="joinhero__txt">
         <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>加入我们</span></nav>
@@ -915,7 +929,13 @@ a.bizrow:focus-visible{background:var(--butter)}
           </a>
         </div>
         <p class="dl__note dl__meta"><span>安卓 arm64 · 67 MB · Android 7.0+</span><span>Windows x64 · 21 MB · Win10+</span></p>
-        <p class="dl__note">GitHub 下载慢？备用镜像：<a href="https://ghproxy.net/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-android-shell.apk" target="_blank" rel="noopener">安卓镜像</a>　·　<a href="https://ghproxy.net/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-windows-shell.exe" target="_blank" rel="noopener">Windows 镜像</a></p>
+        <p class="dl__note">GitHub 下载慢？备用镜像 1：<a href="https://ghproxy.net/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-android-shell.apk" target="_blank" rel="noopener">安卓</a>　·　<a href="https://ghproxy.net/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-windows-shell.exe" target="_blank" rel="noopener">Windows</a>（ghproxy.net）</p>
+        <p class="dl__note">备用镜像 2：<a href="https://gh-proxy.com/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-android-shell.apk" target="_blank" rel="noopener">安卓</a>　·　<a href="https://gh-proxy.com/https://github.com/yangzhisheng594-ux/zlk-assets/releases/download/pkgs/ziliaoku-1.0.100-windows-shell.exe" target="_blank" rel="noopener">Windows</a>（gh-proxy.com）</p>
+        <details class="dl__hash">
+          <summary>安装包校验（SHA256）</summary>
+          <p>安卓 arm64：<code>ed8fc6f7168916164ff68d1780fe81c9a051fa21379491a3be2ee89fe45c7076</code></p>
+          <p>Windows x64：<code>3c91c6677d7d8f8834f6c488aa87299b68822aa9a8ffa0418c0cd8cca2783d83</code></p>
+        </details>
       </div>
       <div class="dl__tips">
         <b>下载前看一眼</b>
@@ -935,7 +955,7 @@ a.bizrow:focus-visible{background:var(--butter)}
     <div class="footer__cols">
       <div>
         <a class="brand" href="#/home">
-          <img class="brand__logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf" alt="友友校园" loading="lazy" decoding="async">
+          <img class="brand__logo" src="./uu-logo.png" alt="友友校园" loading="lazy" decoding="async">
           <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
         </a>
         <p class="footer__about">专注大学生学业与生活的校园服务平台。从华中农业大学起步，走进中南财经政法大学、武汉理工大学、华中师范大学，走向全国。</p>
@@ -977,6 +997,10 @@ a.bizrow:focus-visible{background:var(--butter)}
     </div>
   </div>
 </footer>
+
+<button class="toTop" id="toTop" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+</button>
 
 <script>
 /* ============================================================
@@ -1038,7 +1062,7 @@ a.bizrow:focus-visible{background:var(--butter)}
         ['外校合作','软件服务 / 软件 + 实操陪跑']
       ],
       progress:'已上线：小程序「友友舍洁（华中农业大学）」。外校合作两种档位：<b>500 元</b>软件服务；<b>1000 元</b>软件 + 实操陪跑。',
-      shot:{img:'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QOpXbgKLloIdmgxfdGqctohHnvg', alt:'友友舍洁小程序首页截图', cap:'友友舍洁小程序首页（华中农业大学）'},
+      shot:{id:'shejie', cap:'友友舍洁小程序首页（华中农业大学）'},
       cta:[['谈外校合作','#/coop','red']]
     },
     youxiaotong: {
@@ -1052,7 +1076,7 @@ a.bizrow:focus-visible{background:var(--butter)}
         ['在线答疑','公众号后台直接留言咨询']
       ],
       progress:'已上线。微信搜索公众号「狮山U校通」关注，后台留言即可咨询。<span class="corner-hint">更多校园服务：见公众号「狮山U校通」</span>',
-      shot:{img:'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SKQxboqFZoTUcgxr9tlcNkI7nZc', alt:'狮山U校通公众号主页截图', cap:'公众号「狮山U校通」主页'},
+      shot:{id:'youxiao', cap:'公众号「狮山U校通」主页'},
       cta:[]
     },
     zulin: {
@@ -1091,17 +1115,9 @@ a.bizrow:focus-visible{background:var(--butter)}
     document.getElementById('dLead').textContent = b.lead;
     document.getElementById('dDesc').textContent = b.desc;
     var shot = document.getElementById('dShot');
-    shot.textContent = '';
     if(b.shot){
-      var im = document.createElement('img');
-      im.src = b.shot.img;
-      im.alt = b.shot.alt;
-      im.loading = 'lazy';
-      im.decoding = 'async';
-      var cap = document.createElement('figcaption');
-      cap.textContent = b.shot.cap;
-      shot.appendChild(im);
-      shot.appendChild(cap);
+      shot.querySelectorAll('img').forEach(function(im){ im.hidden = im.id !== 'dShot' + b.shot.id.charAt(0).toUpperCase() + b.shot.id.slice(1); });
+      document.getElementById('dShotCap').textContent = b.shot.cap;
       shot.hidden = false;
     } else {
       shot.hidden = true;
@@ -1221,6 +1237,18 @@ a.bizrow:focus-visible{background:var(--butter)}
     var resetBtn = stageEl.querySelector('.stage__reset');
     if(resetBtn) resetBtn.addEventListener('click', function(e){ e.stopPropagation(); setDrag(0, 0); });
     window.addEventListener('resize', function(){ if(curDx || curDy) setDrag(0, 0); }, {passive:true});
+  }
+
+  /* ===== 返回顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    var syncTop = function(){ toTop.classList.toggle('is-on', window.scrollY > 360); };
+    window.addEventListener('scroll', syncTop, {passive:true});
+    syncTop();
+    toTop.addEventListener('click', function(){
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      try{ window.scrollTo({top:0, left:0, behavior: reduce ? 'auto' : 'smooth'}); }catch(err){ window.scrollTo(0, 0); }
+    });
   }
 
   /* ===== 微信号复制 ===== */
