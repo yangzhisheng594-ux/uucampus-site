@@ -12,17 +12,19 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="友友校园 UUCAMPUS">
 <meta property="og:url" content="https://uucampus.site">
-<meta property="og:image" content="https://uucampus.site/uu-logo.png">
+<meta property="og:image" content="https://uucampus.site/uu-logo-512.jpg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
 <meta property="og:image:alt" content="友友校园 UU校园">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://uucampus.site/">
+<link rel="preload" as="font" href="./uu-font-sub.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="./uu-mascot.webp" type="image/webp">
-<link rel="preload" as="font" href="./uu-f-70813013.woff2" type="font/woff2" crossorigin>
-<link rel="icon" href="./uu-logo.png">
-<link rel="apple-touch-icon" href="./uu-logo.png">
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="stylesheet" href="./uu-font.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"友友校园","alternateName":["UUCAMPUS","UU校园"],"url":"https://uucampus.site/","logo":"https://uucampus.site/uu-logo.png","description":"专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。"}
+{"@context":"https://schema.org","@type":"Organization","name":"友友校园","alternateName":["UUCAMPUS","UU校园"],"url":"https://uucampus.site/","logo":"https://uucampus.site/uu-logo-512.jpg","description":"专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。"}
 </script>
 <style>
 /* 友友校园官网 v13 · 黄色主调 + 集团门户（多视图）
@@ -56,7 +58,7 @@ ul,ol{list-style:none}
 img{display:block;max-width:100%}
 ::selection{background:var(--yellow);color:var(--ink)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
-.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 
@@ -75,7 +77,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 .header.is-solid{background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom-color:var(--line)}
 .nav{display:flex;align-items:center;gap:20px;height:74px}
 .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
-.brand__logo{width:46px;height:46px;border-radius:12px;display:block;box-shadow:0 2px 6px rgba(29,23,22,.14);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.brand__logo{width:46px;height:46px;flex:0 0 auto;border-radius:12px;display:block;object-fit:cover;background:var(--yellow);box-shadow:0 2px 6px rgba(29,23,22,.14);transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .brand:hover .brand__logo{transform:rotate(-6deg) scale(1.06)}
 .brand__sub{display:flex;flex-direction:column}
 .brand__name{font-size:18px;font-weight:900;line-height:1.15;letter-spacing:-.01em}
@@ -375,22 +377,33 @@ a.bizrow:focus-visible{background:var(--butter)}
 @media (max-width:940px){
   .topbar{display:none}
   .nav{height:auto;flex-wrap:wrap;padding-top:10px;gap:0 10px}
-  .brand{flex:1 1 auto;padding-bottom:10px}
-  .nav__cta{padding-bottom:10px}
+  .brand{flex:1 1 auto;padding-bottom:10px;overflow:hidden;max-height:64px;transition:max-height .25s ease,opacity .2s ease,padding .25s ease}
+  .nav__cta{padding-bottom:10px;overflow:hidden;max-height:64px;transition:max-height .25s ease,opacity .2s ease,padding .25s ease}
   .nav__cta .btn--line{display:none}
-  .menu{order:3;flex:1 0 100%;margin:0;overflow-x:auto;border-top:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .header.is-compact .nav{padding-top:0}
+  .header.is-compact .brand,.header.is-compact .nav__cta{max-height:0;opacity:0;padding-bottom:0;pointer-events:none}
+  .header.is-compact .menu{border-top-color:transparent}
+  .menu{order:3;flex:1 0 100%;min-width:0;margin:0;overflow-x:auto;border-top:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
   .menu::-webkit-scrollbar{display:none}
-  .menu > li{flex:0 0 auto}
-  .menu > li > a{padding:12px 12px;font-size:14.5px}
-  .menu > li > a.is-active::after{bottom:6px}
+  .menu > li{flex:1 1 0;min-width:0}
+  .menu > li > a{padding:12px 4px;font-size:14px;text-align:center}
+  .menu > li > a.is-active::after{bottom:6px;left:18%;right:18%}
   .drop{display:none}
+  .btn--sm{min-height:44px;padding-top:9px;padding-bottom:9px;line-height:1.2}
+  .crumb a{display:inline-flex;align-items:center;min-height:40px}
+  .side__cta a{display:inline-flex;align-items:center;min-height:40px}
+  .contact-link{min-height:40px;align-items:center}
+  .dl__note a{display:inline-flex;align-items:center;min-height:40px;padding:0 6px;margin:0 -6px;vertical-align:middle}
+  .dl__hash summary{display:flex;align-items:center;min-height:40px}
+  .footer ul li{margin-top:2px}
+  .footer ul a,.footer .footer-copy{display:inline-flex;align-items:center;min-height:40px;padding:2px 0}
   .hero__grid,.detail__grid,.dl__grid,.about-grid,.join{grid-template-columns:1fr}
   .hero{padding-top:clamp(26px,5vw,40px)}
   .hero h1{font-size:clamp(46px,8.8vw,80px)}
   .hero__sub{font-size:clamp(16px,2vw,19px);max-width:30em}
-  .heroArt{min-height:0;width:100%;max-width:520px;margin:12px auto 0;overflow:visible;border-radius:0;display:flex;flex-direction:column;align-items:flex-start}
-  .heroArt__mascot{position:static;width:100%;height:auto;aspect-ratio:auto;transform:none;border-radius:0;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);mask-composite:intersect;animation:none}
-  .heroArt .stage{position:relative;left:auto;bottom:auto;width:min(70%,268px);margin:-13% 0 0 3%;padding:12px}
+  .heroArt{min-height:0;width:100%;max-width:420px;margin:18px auto 0;overflow:visible;border-radius:0;display:flex;flex-direction:column;align-items:center}
+  .heroArt__mascot{position:static;width:min(68vw,264px);height:auto;aspect-ratio:auto;transform:none;border-radius:30px;box-shadow:0 16px 38px rgba(29,23,22,.16);-webkit-mask-image:none;mask-image:none;animation:none}
+  .heroArt .stage{position:relative;left:auto;bottom:auto;width:min(78%,268px);margin:-34px 0 12px;padding:12px}
   .joinhero{padding-bottom:0}
   .joinhero__txt{max-width:none}
   .joinhero__bg{position:static;order:2;transform:none;width:100%;max-width:540px;height:auto;aspect-ratio:auto;margin:10px auto 0;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);mask-composite:intersect}
@@ -414,8 +427,9 @@ a.bizrow:focus-visible{background:var(--butter)}
   .hero__sub{margin-left:auto;margin-right:auto}
   .hero__cta{justify-content:center}
   .hero__grid{gap:6px 0}
-  .heroArt{max-width:560px}
-  .heroArt__mascot{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 78%,transparent 100%);mask-composite:intersect}
+  .heroArt{max-width:460px}
+  .heroArt__mascot{width:min(54vw,300px);-webkit-mask-image:none;mask-image:none}
+  .heroArt .stage{width:min(68%,300px)}
   .joinhero__bg{max-width:640px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 15%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 76%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 15%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 76%,transparent 100%);mask-composite:intersect}
   .dl__grid{justify-items:center;text-align:center}
   .dl__grid > div:first-child{width:100%;max-width:620px;margin:0 auto}
@@ -425,14 +439,18 @@ a.bizrow:focus-visible{background:var(--butter)}
   .shot{align-items:center}
 }
 @media (max-width:560px){
-  .menu{overflow:visible}
-  .menu > li{flex:1 1 0}
+  .menu{overflow-x:auto}
+  .menu > li{flex:1 1 0;min-width:0}
   .menu > li > a{padding:11px 4px;font-size:13.5px;text-align:center}
   .menu > li > a.is-active::after{left:22%;right:22%}
   .hero h1{font-size:clamp(40px,13.2vw,64px)}
   .hero__sub{margin-top:16px}
   .hero__cta .btn{flex:1 1 auto}
-  .heroArt .stage{width:min(72%,250px);padding:10px}
+  .heroArt{max-width:360px}
+  .heroArt__mascot{width:min(64vw,240px);border-radius:28px}
+  .heroArt .stage{width:min(76%,248px);margin:-32px 0 12px;padding:10px}
+  .joinhero{padding-bottom:18px}
+  .joinhero__bg{width:min(66vw,240px);border-radius:28px;margin:18px auto 0;box-shadow:0 16px 38px rgba(29,23,22,.16);-webkit-mask-image:none;mask-image:none}
   .heroArt .stage .files{padding:2px 6px 6px}
   .heroArt .stage .files li{padding:7px 6px;gap:8px}
   .heroArt .stage .file__t{font-size:12px}
@@ -443,11 +461,13 @@ a.bizrow:focus-visible{background:var(--butter)}
   .footer__cols{grid-template-columns:1fr}
 }
 @media (max-width:360px){
+  .wrap{padding-left:16px;padding-right:16px}
   .brand{gap:8px}
   .brand__logo{width:40px;height:40px;border-radius:10px}
   .brand__name{font-size:16px}
   .brand__en{font-size:9px;letter-spacing:.02em}
   .nav__cta .btn--sm{padding:8px 14px;font-size:13px}
+  .menu > li > a{padding:11px 2px;font-size:12.5px}
   .heroArt .stage{width:min(78%,236px);padding:9px}
   .heroArt .stage .win__bar{padding:9px 11px}
   .app__search{padding:9px 10px;gap:8px;margin:10px 10px 4px}
@@ -485,7 +505,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 <header class="header">
   <div class="wrap nav">
     <a class="brand" href="#/home" aria-label="友友校园首页">
-      <img class="brand__logo" src="./uu-logo.png" alt="友友校园">
+      <img class="brand__logo" src="./uu-logo-sm.webp" alt="友友校园" width="46" height="46" decoding="async" fetchpriority="high">
       <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
     </a>
     <ul class="menu">
@@ -782,8 +802,8 @@ a.bizrow:focus-visible{background:var(--butter)}
       <div>
         <p class="detail__lead" id="dDesc"></p>
         <figure class="shot" id="dShot" hidden>
-          <img id="dShotShejie" src="./uu-shejie.png" alt="友友舍洁小程序首页截图" loading="lazy" decoding="async" hidden>
-          <img id="dShotYouxiao" src="./uu-youxiao.png" alt="狮山U校通公众号主页截图" loading="lazy" decoding="async" hidden>
+          <img id="dShotShejie" src="./uu-shejie.webp" alt="友友舍洁小程序首页截图" width="615" height="1158" loading="lazy" decoding="async" hidden>
+          <img id="dShotYouxiao" src="./uu-youxiao.webp" alt="狮山U校通公众号主页截图" width="739" height="1263" loading="lazy" decoding="async" hidden>
           <figcaption id="dShotCap"></figcaption>
         </figure>
         <h2>做什么</h2>
@@ -955,7 +975,7 @@ a.bizrow:focus-visible{background:var(--butter)}
     <div class="footer__cols">
       <div>
         <a class="brand" href="#/home">
-          <img class="brand__logo" src="./uu-logo.png" alt="友友校园" loading="lazy" decoding="async">
+          <img class="brand__logo" src="./uu-logo-sm.webp" alt="友友校园" width="46" height="46" loading="lazy" decoding="async">
           <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
         </a>
         <p class="footer__about">专注大学生学业与生活的校园服务平台。从华中农业大学起步，走进中南财经政法大学、武汉理工大学、华中师范大学，走向全国。</p>
@@ -1105,7 +1125,12 @@ a.bizrow:focus-visible{background:var(--butter)}
   };
   var navLinks = document.querySelectorAll('[data-nav]');
   var headerEl = document.querySelector('.header');
-  function syncHeader(){ if(headerEl) headerEl.classList.toggle('is-solid', window.scrollY > 6); }
+  function syncHeader(){
+    if(!headerEl) return;
+    var y = window.scrollY || window.pageYOffset || 0;
+    headerEl.classList.toggle('is-solid', y > 6);
+    headerEl.classList.toggle('is-compact', y > 120);
+  }
   window.addEventListener('scroll', syncHeader, {passive:true});
 
   function renderDetail(id){
