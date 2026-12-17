@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>友友校园 UUCAMPUS · 专注大学生学业与生活的校园服务平台</title>
+<meta name="description" content="友友校园（UUCAMPUS）是专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。华中农业大学起步，服务武汉各高校，走向全国。">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="友友校园 UUCAMPUS">
+<meta property="og:description" content="六条业务线，一支学生团队。华中农业大学起步，服务武汉各高校，走向全国。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="友友校园 UUCAMPUS">
+<meta property="og:url" content="https://uucampus.site">
+<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf">
+<meta name="twitter:card" content="summary">
+<link rel="preload" as="image" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" type="image/webp">
+<link rel="icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf">
+<link rel="preconnect" href="https://fontsapi.zeoseven.com" crossorigin>
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="preconnect" href="https://media.doubao.com">
+<link rel="stylesheet" href="https://fontsapi.zeoseven.com/116/main/result.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<style>
+/* 友友校园官网 v13 · 黄色主调 + 集团门户（多视图）
+   首页 / 关于我们 / 业务体系(六条各一页) / 商务合作 / 加入我们 / 下载
+   黄做主色（首屏、页头），白做内容底；红只做按钮与标记 */
+:root{
+  --ink:#1D1716;
+  --ink2:#6C615D;
+  --red:#D63B36;
+  --red-dark:#A8271F;
+  --red-ink:#A51C16;
+  --red-soft:#FCEDEA;
+  --yellow:#F7D649;
+  --butter:#FFF7DC;
+  --paper:#FFFFFF;
+  --line:#EFE6E2;
+  --line-dark:#E2D6D0;
+  --shadow:0 0 0 1px rgba(29,23,22,.04),0 2px 6px rgba(29,23,22,.04),0 14px 32px rgba(29,23,22,.08);
+
+  --sans:"Baloo 2","Kingnammm Maiyuan 2","MaokenZhuyuanTi","Yuanti SC","YouYuan","PingFang SC","Microsoft YaHei UI",sans-serif;
+  --latin:"Baloo 2","Kingnammm Maiyuan 2","MaokenZhuyuanTi",sans-serif;
+
+  --pad:clamp(20px,4.2vw,56px);
+  --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+::selection{background:var(--yellow);color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
+
+/* ---------- 顶栏 ---------- */
+.topbar{background:var(--ink);color:rgba(255,255,255,.7);font-size:12.5px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:34px;overflow:hidden}
+.topbar__l{white-space:nowrap}
+.topbar__l b{color:#fff;font-weight:600}
+.topbar__r{display:flex;align-items:center;white-space:nowrap}
+.topbar__r a,.topbar__r span{padding:0 12px;border-left:1px solid rgba(255,255,255,.16)}
+.topbar__r a:first-child,.topbar__r span:first-child{border-left:0}
+.topbar__r a:hover{color:var(--yellow)}
+
+/* ---------- 导航 ---------- */
+.header{position:sticky;top:0;z-index:90;background:transparent;border-bottom:1px solid transparent;transition:background .28s ease,border-color .28s ease}
+.header.is-solid{background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:74px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand__logo{width:46px;height:46px;border-radius:12px;display:block;box-shadow:0 2px 6px rgba(29,23,22,.14);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.brand:hover .brand__logo{transform:rotate(-6deg) scale(1.06)}
+.brand__sub{display:flex;flex-direction:column}
+.brand__name{font-size:18px;font-weight:900;line-height:1.15;letter-spacing:-.01em}
+.brand__en{display:block;font-size:10px;letter-spacing:.08em;color:var(--ink2);margin-top:2px;font-weight:700}
+.menu{margin-left:4px;display:flex;align-items:center}
+.menu > li{position:relative}
+.menu > li > a{display:block;padding:12px 13px;font-size:15px;font-weight:500;color:var(--ink);letter-spacing:-.01em;white-space:nowrap;position:relative}
+.menu > li > a:hover{color:var(--red)}
+.menu > li > a.is-active{font-weight:700}
+.menu > li > a.is-active::after{content:"";position:absolute;left:13px;right:13px;bottom:4px;height:2px;background:var(--red);border-radius:2px}
+.drop{position:absolute;top:100%;left:0;min-width:220px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(29,23,22,.11);padding:8px;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.menu > li:hover .drop,.menu > li:focus-within .drop{opacity:1;visibility:visible;transform:translateY(0)}
+.drop a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:9px;font-size:14.5px;font-weight:500}
+.drop a:hover{background:var(--butter);color:var(--ink)}
+.drop em{font-style:normal;font-size:11.5px;color:var(--ink2);font-family:var(--latin);font-weight:700}
+.nav__cta{margin-left:auto;display:flex;align-items:center;gap:10px}
+
+/* ---------- 按钮 ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-size:15px;font-weight:700;border-radius:999px;padding:11px 24px;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,transform .18s cubic-bezier(.22,1,.36,1);white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:16px;height:16px;flex:0 0 auto;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.btn:hover svg{transform:translateY(2px)}
+.btn--red{background:var(--red);color:var(--paper);box-shadow:0 3px 0 var(--red-dark)}
+.btn--red:hover{background:var(--red);transform:translateY(2px);box-shadow:0 1px 0 var(--red-dark)}
+.btn--red:active{transform:translateY(3px);box-shadow:0 0 0 var(--red-dark)}
+.btn--line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line-dark)}
+.btn--line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn--line:hover svg{transform:none}
+.btn--sm{padding:8px 16px;font-size:13.5px}
+.btn--lg{padding:15px 32px;font-size:16.5px}
+
+/* ---------- 视图 ---------- */
+.view{display:none}
+.view.is-on{display:block;animation:viewIn .34s cubic-bezier(.22,1,.36,1)}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- 首屏（黄底海报） ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#F9C736 0%,#F7D649 46%,#F7D64B 100%);padding:clamp(38px,5vw,72px) 0 clamp(34px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.13;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,28%),rgba(255,255,255,.42),transparent 62%)}
+.hero > .wrap{position:relative;z-index:1}
+.hero .kicker,.pagehead .crumb{color:rgba(29,23,22,.72)}
+.hero .kicker::before{background:var(--ink)}
+.hero .btn--line,.pagehead .btn--line{box-shadow:inset 0 0 0 1.5px rgba(29,23,22,.55)}
+.hero .btn--line:hover{box-shadow:inset 0 0 0 1.5px var(--ink);background:rgba(255,255,255,.35)}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(16px,3vw,44px);align-items:center}
+.hero__copy{position:relative;z-index:4}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--ink2);letter-spacing:.02em}
+.kicker::before{content:"";width:18px;height:2px;background:var(--red)}
+.hero h1{margin-top:18px;font-size:clamp(42px,5.6vw,84px);line-height:1.04;letter-spacing:-.02em;font-weight:900}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .ln > span{display:inline-block;white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--red-ink)}
+.hero__sub{margin-top:22px;font-size:clamp(16px,1.35vw,19px);color:rgba(29,23,22,.8);line-height:1.7;max-width:21em;text-wrap:pretty}
+.hero__cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .hero__cta{margin-top:30px}
+.hero .kicker{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) backwards}
+.hero h1 .ln > span{animation:lineUp .9s cubic-bezier(.22,1,.36,1) backwards}
+.hero h1 .ln:nth-child(1) > span{animation-delay:.05s}
+.hero h1 .ln:nth-child(2) > span{animation-delay:.17s}
+.hero__sub{animation:fadeUp .7s cubic-bezier(.22,1,.36,1) .3s backwards}
+.hero .hero__cta{animation:fadeUp .7s cubic-bezier(.22,1,.36,1) .4s backwards}
+@keyframes lineUp{from{transform:translateY(112%)}to{transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* 右侧：UU校园 3D 底图 + 资料哭悬浮窗 */
+.heroArt{position:relative;align-self:stretch;min-height:clamp(420px,45vw,560px)}
+.heroArt__mascot{position:absolute;top:50%;right:-20%;height:118%;width:auto;max-width:none;aspect-ratio:1/1;transform:translateY(-50%);pointer-events:none;z-index:1;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 22%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 22%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 4%,#000 88%,transparent 100%);mask-composite:intersect;animation:artIn 1s cubic-bezier(.22,1,.36,1) backwards,artFloat 7s ease-in-out 1.15s infinite}
+@keyframes artIn{from{opacity:0;transform:translateY(-50%) scale(.94)}to{opacity:1;transform:translateY(-50%) scale(1)}}
+@keyframes artFloat{0%,100%{transform:translateY(-50%)}50%{transform:translateY(calc(-50% + 9px))}}
+.heroArt .stage{position:absolute;left:-36%;bottom:clamp(4px,1.6vw,14px);width:250px;z-index:6;padding:12px;--dx:0px;--dy:0px;transform:translate(var(--dx),var(--dy)) rotate(-2deg);cursor:grab;user-select:none;-webkit-user-select:none;box-shadow:0 26px 54px rgba(29,23,22,.2);transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .35s;animation:fadeUp .8s cubic-bezier(.22,1,.36,1) .42s backwards}
+.heroArt .stage:hover{transform:translate(var(--dx),var(--dy)) rotate(0deg) translateY(-4px);box-shadow:0 32px 60px rgba(29,23,22,.24)}
+.heroArt .stage.is-drag{cursor:grabbing;transition:none;transform:translate(var(--dx),var(--dy)) rotate(0deg) scale(1.02);box-shadow:0 34px 64px rgba(29,23,22,.28)}
+.win__grip{margin-left:auto;display:grid;grid-template-columns:repeat(3,3px);gap:2px;flex:0 0 auto}
+.win__grip i{width:3px;height:3px;border-radius:50%;background:var(--line-dark)}
+.stage__reset{position:absolute;top:-12px;right:-12px;width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--paper);border:0;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 10px rgba(29,23,22,.28);z-index:3;transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.stage__reset:hover{transform:scale(1.12)}
+.stage__reset svg{width:14px;height:14px}
+.stage.is-moved .stage__reset{display:flex}
+.heroArt .stage .win{box-shadow:none;border:1px solid var(--line)}
+.stage{background:var(--paper);border-radius:28px;padding:clamp(16px,2.2vw,26px);position:relative;box-shadow:0 24px 48px rgba(29,23,22,.12)}
+.stage__tag{position:absolute;top:-11px;right:18px;background:var(--red);color:var(--paper);font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 11px;z-index:3;box-shadow:0 3px 0 var(--red-dark)}
+
+/* 事实陈述 */
+.factline{font-size:clamp(19px,2.1vw,26px);font-weight:700;letter-spacing:-.01em;line-height:1.6;max-width:34em;text-wrap:pretty}
+.factline b{font-weight:900}
+.win{background:var(--paper);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;text-align:left}
+.win__bar{display:flex;align-items:center;gap:8px;padding:11px 15px;border-bottom:1px solid var(--line)}
+.win__dots{display:flex;gap:6px}
+.win__dots i{width:8px;height:8px;border-radius:50%;background:var(--line-dark)}
+.win__dots i:first-child{background:var(--red)}
+.win__name{font-size:12px;font-weight:700;color:var(--ink2);margin-left:4px}
+.app__search{display:flex;align-items:center;gap:10px;margin:14px 14px 4px;padding:11px 13px;border-radius:11px;background:var(--butter);font-size:14px}
+.app__search svg{width:16px;height:16px;flex:0 0 auto;stroke:var(--ink2)}
+.app__search-ph{flex:1;min-width:0;font-size:14px;font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app__search .chip{margin-left:auto;background:var(--red);color:var(--paper);font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px;flex:0 0 auto}
+.files{padding:2px 8px 8px}
+.files li{display:flex;align-items:center;gap:12px;padding:9px 8px}
+.files li + li{border-top:1px solid var(--line)}
+.file__tag{width:34px;height:34px;border-radius:9px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:900;background:var(--yellow);color:var(--ink)}
+.file__tag--pdf{background:var(--red-soft);color:var(--red-dark)}
+.file__t{display:block;font-size:13.5px;font-weight:700;line-height:1.35}
+.file__d{display:block;font-size:11.5px;color:var(--ink2)}
+
+/* ---------- 分节 ---------- */
+.sec{padding:clamp(46px,5vw,72px) 0;border-top:1px solid var(--line)}
+.sec--soft{background:#FDFBF9}
+.sec__head{margin-bottom:clamp(20px,2.6vw,30px)}
+.sec__head h2{margin-top:12px;font-size:clamp(26px,3vw,38px)}
+.sec__head p{margin-top:10px;font-size:15px;color:var(--ink2);max-width:32em}
+.sec__head--row{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 40px;flex-wrap:wrap}
+.sec__head--row p{max-width:24em;margin-top:0}
+
+/* ---------- 子页页头 ---------- */
+.pagehead{background:var(--yellow);padding:clamp(26px,3.4vw,44px) 0 clamp(24px,3vw,38px)}
+.crumb{font-size:12.5px;color:var(--ink2);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.crumb a:hover{color:var(--red)}
+.crumb em{font-style:normal;color:rgba(29,23,22,.35)}
+.pagehead h1{margin-top:14px;font-size:clamp(36px,4.4vw,60px);letter-spacing:-.02em}
+.pagehead__sub{margin-top:10px;font-size:15.5px;color:rgba(29,23,22,.76);max-width:36em;line-height:1.7}
+
+/* ---------- 三栏说明 ---------- */
+.coop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.coop__card{border:1px solid var(--line);border-radius:18px;padding:24px 22px 22px;display:flex;flex-direction:column;background:var(--paper)}
+.coop__no{font-family:var(--latin);font-size:12.5px;font-weight:700;color:var(--red);letter-spacing:.02em}
+.coop__card h3{margin-top:8px;font-size:20px;letter-spacing:-.02em}
+.coop__card h3:first-child{margin-top:0}
+.coop__card--app{background:var(--butter);border-color:transparent}
+.coop__card p{margin-top:8px;font-size:15px;color:var(--ink2);line-height:1.7;flex:1}
+.coop__price{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;font-weight:700;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.coop__price b{font-family:var(--latin);font-weight:900;font-size:24px;line-height:1;color:var(--red)}
+.coop__price span{color:var(--ink2);font-weight:500;font-size:12.5px}
+
+/* ---------- 业务体系（行式目录） ---------- */
+.bizlist{border-top:1px solid var(--line-dark)}
+.bizrow{display:grid;grid-template-columns:52px minmax(0,1.4fr) minmax(0,2fr) 22px;gap:16px;align-items:center;padding:17px 12px;border-bottom:1px solid var(--line);transition:background .18s}
+a.bizrow:hover{background:var(--butter)}
+.bizrow__no{font-family:var(--latin);font-size:13.5px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums;transition:color .18s}
+a.bizrow:hover .bizrow__no,a.bizrow:focus-visible .bizrow__no{color:var(--red)}
+a.bizrow:focus-visible{background:var(--butter)}
+.bizrow__name{font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.2;display:flex;align-items:center;gap:10px}
+.bizrow__name i{width:4px;height:16px;border-radius:2px;background:var(--red);flex:0 0 auto}
+.bizrow__desc{font-size:15px;color:var(--ink2);line-height:1.6}
+.bizrow__go{color:var(--red);font-size:15px;justify-self:end;transition:transform .2s}
+.bizrow:hover .bizrow__go{transform:translateX(4px)}
+
+/* ---------- 业务详情 ---------- */
+.detail{padding:clamp(34px,4vw,56px) 0 clamp(46px,5vw,72px)}
+.detail__grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,4.5vw,64px);align-items:start}
+.detail__lead{font-size:clamp(17px,1.5vw,20px);line-height:1.8;color:var(--ink);max-width:34em}
+.shot{margin:22px 0 4px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.shot[hidden]{display:none}
+.shot img{width:min(100%,286px);height:auto;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.shot figcaption{font-size:12.5px;color:var(--ink2)}
+.detail h2{margin-top:clamp(26px,3vw,38px);font-size:clamp(21px,2vw,26px)}
+.pts{margin-top:14px;border-top:1px solid var(--line-dark)}
+.pts li{display:flex;gap:16px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pts .n{font-family:var(--latin);font-size:13px;font-weight:700;color:var(--ink2);flex:0 0 26px;font-variant-numeric:tabular-nums}
+.pts b{font-weight:700}
+.pts span.d{color:var(--ink2);font-size:14px;margin-left:auto;text-align:right}
+.progress{margin-top:14px;background:var(--butter);border-radius:16px;padding:18px 20px;font-size:14.5px;line-height:1.75;color:var(--ink)}
+.progress b{font-weight:800}
+.detail__cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+
+.side__box{border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px}
+.side__box h4{font-size:12.5px;font-weight:700;color:var(--ink2);letter-spacing:.05em;margin-bottom:8px}
+.side__list li a{display:flex;align-items:center;justify-content:space-between;padding:8px 8px;border-radius:8px;font-size:14.5px;font-weight:500}
+.side__list li a:hover{background:var(--butter)}
+.side__list li a.on{background:var(--butter);font-weight:800}
+.side__list em{font-style:normal;font-size:11px;color:var(--ink2);font-family:var(--latin);margin-left:auto;padding-left:8px}
+.side__cta{margin-top:16px;background:var(--red-soft);border-radius:16px;padding:18px;font-size:13.5px;color:var(--ink);line-height:1.65}
+.side__cta b{display:block;font-size:15px;font-weight:800;margin-bottom:4px}
+.side__cta a{display:inline-block;margin-top:10px;font-weight:700;color:var(--red-dark)}
+
+/* ---------- 发展路径 ---------- */
+.path{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark)}
+.path__item{padding:22px 24px 0 0}
+.path__item + .path__item{padding-left:24px;border-left:1px solid var(--line)}
+.path__y{font-family:var(--latin);font-size:12.5px;font-weight:700;color:var(--red);letter-spacing:.04em}
+.path__t{display:block;margin-top:8px;font-size:20px;font-weight:900;letter-spacing:-.02em}
+.path__d{display:block;margin-top:6px;font-size:14px;color:var(--ink2);line-height:1.65}
+.path__item--now .path__y::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:7px;vertical-align:2px}
+
+/* ---------- 下载 ---------- */
+.dl{background:var(--butter);border-top:0}
+.dl__grid{display:grid;grid-template-columns:minmax(0,1.1fr) auto;gap:clamp(26px,4vw,60px);align-items:center}
+.dl h2{margin-top:12px;font-size:clamp(28px,3.3vw,42px)}
+.dl__sub{margin-top:8px;font-size:15px;color:var(--ink2)}
+.steps{margin-top:20px;display:grid;gap:10px;max-width:26em}
+.steps li{display:flex;align-items:flex-start;gap:12px;font-size:15px;line-height:1.6}
+.steps b{flex:0 0 auto;width:23px;height:23px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:var(--latin);font-weight:400;font-size:12.5px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.dl__cta{margin-top:24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dl__note{font-size:12.5px;color:var(--ink2)}
+.qr{background:var(--paper);border-radius:20px;padding:20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow);min-width:min(100%,290px)}
+.qr__box{width:100px;height:100px;border-radius:12px;flex:0 0 auto;padding:8px;background-clip:content-box;background-image:repeating-linear-gradient(0deg,rgba(29,23,22,.18) 0 3px,transparent 3px 8px),repeating-linear-gradient(90deg,rgba(29,23,22,.18) 0 3px,transparent 3px 8px);box-shadow:inset 0 0 0 1px var(--line)}
+.qr__img{width:118px;height:118px;border-radius:12px;flex:0 0 auto;display:block;border:1px solid var(--line);object-fit:contain;background:var(--paper)}
+.qr__t{font-size:14.5px;font-weight:800;line-height:1.4}
+.qr__d{font-size:12.5px;color:var(--ink2);line-height:1.5;margin-top:2px}
+
+/* ---------- 关于 ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(26px,4vw,56px);align-items:center}
+.about-grid p{font-size:16px;color:var(--ink2);line-height:1.85;max-width:34em}
+.about-grid p + p{margin-top:12px}
+.facts{margin-top:22px;border-top:1px solid var(--line-dark)}
+.facts div{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.facts dt{flex:0 0 74px;color:var(--ink2)}
+.facts dd{font-weight:700}
+.about-logo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-cap{margin-top:10px!important;font-size:12.5px!important;color:var(--ink2)!important;text-align:center;line-height:1.5!important;max-width:none!important}
+
+/* ---------- 合作流程 ---------- */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+.flow div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.flow em{font-style:normal;font-family:var(--latin);font-size:13px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.flow b{display:block;margin-top:6px;font-size:16.5px;font-weight:800}
+.flow span{display:block;margin-top:4px;font-size:14px;color:var(--ink2);line-height:1.6}
+
+/* ---------- 加入我们 ---------- */
+.join{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.join h2{margin-top:12px;font-size:clamp(26px,3vw,38px)}
+.join p{margin-top:10px;font-size:15px;color:var(--ink2);max-width:30em;line-height:1.75}
+.join__logo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+
+/* ---------- 加入我们（大黄底 + UU校园 3D 形象底图） ---------- */
+.joinhero{position:relative;overflow:hidden;background:linear-gradient(180deg,#FCC222 0%,#F9CE43 50%,#F8D24E 100%);padding:clamp(26px,3.4vw,46px) 0 clamp(30px,4vw,54px);min-height:clamp(430px,42vw,560px);display:flex;flex-direction:column;justify-content:center}
+.joinhero__bg{position:absolute;top:50%;right:-2%;transform:translateY(-50%);height:116%;width:auto;aspect-ratio:1/1;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 26%);mask-image:linear-gradient(to right,transparent 0%,#000 26%)}
+.joinhero__in{position:relative;z-index:1;width:100%}
+.joinhero__txt{max-width:min(56%,660px)}
+.joinhero .crumb{color:rgba(29,23,22,.72)}
+.joinhero h1{margin-top:14px;font-size:clamp(48px,7vw,96px);line-height:1.02;letter-spacing:-.01em;color:var(--paper);-webkit-text-stroke:7px var(--red);paint-order:stroke fill;text-shadow:0 5px 0 var(--red-dark)}
+.joinhero__sub{margin-top:18px;font-size:clamp(16px,1.35vw,19px);font-weight:700;color:var(--ink);line-height:1.65;max-width:26em}
+.joinhero__pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--red);color:var(--paper);font-size:clamp(17px,1.6vw,20px);font-weight:800;border-radius:999px;padding:14px 34px;box-shadow:0 6px 0 var(--red-dark);transition:transform .15s,box-shadow .15s}
+.joinhero__pill:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--red-dark)}
+.joinhero__pic{display:none}
+.joinhero__bar{display:flex;width:fit-content;align-items:center;gap:10px;margin-top:24px;background:rgba(29,23,22,.86);color:var(--paper);border-radius:999px;padding:10px 22px;font-size:14px;font-weight:700}
+.joinhero__bar span{opacity:.72;font-weight:500}
+
+/* ---------- 页脚 ---------- */
+.footer{border-top:1px solid var(--line);padding:clamp(30px,3.4vw,46px) 0 0}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+.footer h4{font-size:12.5px;font-weight:700;letter-spacing:.05em;margin-bottom:10px}
+.footer h4 span{font-family:var(--latin);font-weight:400;color:var(--ink2);margin-left:6px;font-size:10.5px;letter-spacing:.14em}
+.footer ul li{margin-top:7px;font-size:14px;color:var(--ink2)}
+.footer ul a{display:inline-block;transition:color .18s,transform .2s cubic-bezier(.22,1,.36,1)}
+.footer ul a:hover{color:var(--red);transform:translateX(3px)}
+.footer__about{margin-top:12px;font-size:13px;color:var(--ink2);line-height:1.7;max-width:24em}
+.footer__legal{margin-top:26px;border-top:1px solid var(--line);padding:14px 0 18px;display:flex;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2)}
+
+/* ---------- 二维码放大 ---------- */
+.qr__img{cursor:zoom-in;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.qr__img:hover{transform:scale(1.04);box-shadow:0 8px 22px rgba(29,23,22,.14)}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(29,23,22,.74);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .22s}
+.lightbox.is-on{opacity:1}
+.lightbox figure{background:var(--paper);border-radius:24px;padding:24px 24px 18px;text-align:center;transform:scale(.92);transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.lightbox.is-on figure{transform:scale(1)}
+.lightbox img{width:min(72vw,280px);height:auto;border-radius:14px;border:1px solid var(--line)}
+.lightbox figcaption{margin-top:10px;font-size:14px;font-weight:800}
+.lightbox span{display:block;margin-top:2px;font-size:12.5px;color:var(--ink2)}
+.lightbox[hidden]{display:none}
+
+@media (max-width:1080px){
+  .menu > li > a{padding:12px 10px;font-size:14px}
+  .nav{gap:12px}
+}
+@media (max-width:940px){
+  .topbar{display:none}
+  .nav{height:auto;flex-wrap:wrap;padding-top:10px;gap:0 10px}
+  .brand{flex:1 1 auto;padding-bottom:10px}
+  .nav__cta{padding-bottom:10px}
+  .nav__cta .btn--line{display:none}
+  .menu{order:3;flex:1 0 100%;margin:0;overflow-x:auto;border-top:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .menu::-webkit-scrollbar{display:none}
+  .menu > li{flex:0 0 auto}
+  .menu > li > a{padding:12px 12px;font-size:14.5px}
+  .menu > li > a.is-active::after{bottom:6px}
+  .drop{display:none}
+  .hero__grid,.detail__grid,.dl__grid,.about-grid,.join{grid-template-columns:1fr}
+  .hero{padding-top:clamp(26px,5vw,40px)}
+  .hero h1{font-size:clamp(46px,8.8vw,80px)}
+  .hero__sub{font-size:clamp(16px,2vw,19px)}
+  .heroArt{min-height:0;width:100%;max-width:520px;margin:12px auto 0;overflow:visible;border-radius:0;display:flex;flex-direction:column;align-items:flex-start}
+  .heroArt__mascot{position:static;width:100%;height:auto;aspect-ratio:auto;transform:none;border-radius:0;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 2%,#000 82%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 2%,#000 82%,transparent 100%);mask-composite:intersect;animation:none}
+  .heroArt .stage{position:relative;left:auto;bottom:auto;width:min(70%,268px);margin:-13% 0 0 3%;padding:12px}
+  .joinhero{padding-bottom:0}
+  .joinhero__txt{max-width:none}
+  .joinhero__bg{position:static;order:2;transform:none;width:100%;max-width:540px;height:auto;aspect-ratio:auto;margin:10px auto 0;-webkit-mask-image:none;mask-image:none}
+  .joinhero h1{-webkit-text-stroke-width:5px}
+  .joinhero__bar{border-radius:16px;line-height:1.5}
+  .bizrow{grid-template-columns:34px minmax(0,1fr) 18px;gap:10px 12px;padding:15px 8px}
+  .bizrow__desc{grid-column:2 / -1}
+  .bizrow__go{grid-column:3;grid-row:1;justify-self:end}
+  .bizrow__name{font-size:19px}
+  .coop,.path{grid-template-columns:1fr}
+  .path__item{padding:18px 0 0}
+  .path__item + .path__item{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .flow{grid-template-columns:1fr 1fr}
+  .pts span.d{display:none}
+  .footer__cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .menu{overflow:visible}
+  .menu > li{flex:1 1 0}
+  .menu > li > a{padding:11px 4px;font-size:13.5px;text-align:center}
+  .menu > li > a.is-active::after{left:22%;right:22%}
+  .hero h1{font-size:clamp(40px,13.2vw,64px)}
+  .hero__sub{margin-top:16px}
+  .hero__cta .btn{flex:1 1 auto}
+  .heroArt .stage{width:min(72%,250px);padding:10px}
+  .heroArt .stage .files{padding:2px 6px 6px}
+  .heroArt .stage .files li{padding:7px 6px;gap:8px}
+  .heroArt .stage .file__t{font-size:12px}
+  .heroArt .stage .file__tag{width:30px;height:30px;font-size:9px}
+  .heroArt .stage .win__name{font-size:11.5px}
+  .qr{flex-direction:column;align-items:flex-start}
+  .flow{grid-template-columns:1fr}
+  .footer__cols{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  .brand{gap:8px}
+  .brand__logo{width:40px;height:40px;border-radius:10px}
+  .brand__name{font-size:16px}
+  .brand__en{font-size:9px;letter-spacing:.02em}
+  .nav__cta .btn--sm{padding:8px 14px;font-size:13px}
+  .heroArt .stage{width:min(78%,236px);padding:9px}
+  .heroArt .stage .win__bar{padding:9px 11px}
+  .app__search{padding:9px 10px;gap:8px;margin:10px 10px 4px}
+  .app__search-ph{font-size:12px}
+  .app__search .chip{padding:3px 9px;font-size:11px}
+  .heroArt .stage .files{padding:2px 4px 4px}
+  .heroArt .stage .files li{padding:6px 4px;gap:7px}
+  .heroArt .stage .file__t{font-size:11.5px}
+  .heroArt .stage .file__d{font-size:10.5px}
+  .heroArt .stage .file__tag{width:27px;height:27px;font-size:8.5px}
+  .hero__cta .btn--lg{padding:13px 20px;font-size:15.5px}
+  .flow{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶栏 ===== -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="topbar__l"><b>友友校园 UUCAMPUS</b>　UU校园 · 专注大学生学业与生活的校园服务平台</span>
+    <span class="topbar__r">
+      <a href="#/download">APP 下载</a>
+      <a href="#/coop">商务合作</a>
+      <a href="#/join">加入我们</a>
+      <span>公众号：狮山U校通</span>
+    </span>
+  </div>
+</div>
+
+<!-- ===== 导航 ===== -->
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#/home" aria-label="友友校园首页">
+      <img class="brand__logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf" alt="友友校园">
+      <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
+    </a>
+    <ul class="menu">
+      <li><a data-nav="home" href="#/home">首页</a></li>
+      <li><a data-nav="about" href="#/about">关于我们</a></li>
+      <li>
+        <a data-nav="biz" href="#/biz">业务体系</a>
+        <div class="drop">
+          <a href="#/biz/ziliao"><span>资料哭</span><em>01</em></a>
+          <a href="#/biz/ujidian"><span>U绩点</span><em>02</em></a>
+          <a href="#/biz/uuyouxuan"><span>UU优选</span><em>03</em></a>
+          <a href="#/biz/shejie"><span>友友舍洁</span><em>04</em></a>
+          <a href="#/biz/youxiaotong"><span>狮山U校通</span><em>05</em></a>
+          <a href="#/biz/zulin"><span>UU租赁</span><em>06</em></a>
+        </div>
+      </li>
+      <li><a data-nav="coop" href="#/coop">商务合作</a></li>
+      <li><a data-nav="join" href="#/join">加入我们</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a class="btn btn--line btn--sm" href="#/coop">合作咨询</a>
+      <a class="btn btn--red btn--sm" href="#/download" data-qr>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
+        下载 APP
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     视图：首页
+     ============================================================ -->
+<main id="view-home" class="view is-on">
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero__grid">
+      <div class="hero__copy">
+        <span class="kicker">华中农业大学 · 武汉各高校 · 走向全国</span>
+        <h1><span class="ln"><span>专注大学生的</span></span><span class="ln"><span><em>学业与生活</em></span></span></h1>
+        <p class="hero__sub">六条业务线，一支学生团队。资料、绩点、跑腿代购、宿舍清洁、校园优惠与设备租赁，一件件做扎实。</p>
+        <div class="hero__cta">
+          <a class="btn btn--red btn--lg" href="#/download" data-qr>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
+            下载资料哭
+          </a>
+          <a class="btn btn--line btn--lg" href="#/biz">业务体系</a>
+        </div>
+      </div>
+      <div class="heroArt">
+        <img class="heroArt__mascot" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园" decoding="async" fetchpriority="high">
+        <div class="stage" id="stage">
+        <button class="stage__reset" type="button" aria-label="复位">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        </button>
+        <span class="stage__tag">资料哭 · 校园资料库</span>
+        <div class="win">
+          <div class="win__bar">
+            <span class="win__dots"><i></i><i></i><i></i></span>
+            <span class="win__name">资料哭</span>
+            <span class="win__grip"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="app__search">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+            <span class="app__search-ph">搜课程、真题</span>
+            <span class="chip">搜索</span>
+          </div>
+          <ul class="files">
+            <li>
+              <span class="file__tag file__tag--pdf">PDF</span>
+              <span><span class="file__t">期末真题</span><span class="file__d">按课程整理，含答案解析</span></span>
+            </li>
+            <li>
+              <span class="file__tag">PPT</span>
+              <span><span class="file__t">课堂课件</span><span class="file__d">按学期、按讲次归档</span></span>
+            </li>
+            <li>
+              <span class="file__tag file__tag--pdf">PDF</span>
+              <span><span class="file__t">复习资料</span><span class="file__d">提纲、词表与重点</span></span>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 业务体系目录 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2>六大业务线</h2>
+      </div>
+      <div class="bizlist">
+        <a class="bizrow" href="#/biz/ziliao">
+          <span class="bizrow__no">01</span>
+          <span class="bizrow__name"><i></i>资料哭</span>
+          <span class="bizrow__desc">校园资料库 APP · 真题、课件、复习资料，搜一下就有</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/ujidian">
+          <span class="bizrow__no">02</span>
+          <span class="bizrow__name"><i></i>U绩点</span>
+          <span class="bizrow__desc">成绩与绩点工具 · 录入成绩单，自动算平均绩点</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/uuyouxuan">
+          <span class="bizrow__no">03</span>
+          <span class="bizrow__name"><i></i>UU优选</span>
+          <span class="bizrow__desc">跑腿代购小程序 · 超市原价代购，加少量跑腿费</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/shejie">
+          <span class="bizrow__no">04</span>
+          <span class="bizrow__name"><i></i>友友舍洁</span>
+          <span class="bizrow__desc">宿舍清洁上门服务 · 本校跑通，开放外校合作</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/youxiaotong">
+          <span class="bizrow__no">05</span>
+          <span class="bizrow__name"><i></i>狮山U校通</span>
+          <span class="bizrow__desc">校园优惠公众号 · 电话卡、校园卡、驾校、商家优惠</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/zulin">
+          <span class="bizrow__no">06</span>
+          <span class="bizrow__name"><i></i>UU租赁</span>
+          <span class="bizrow__desc">设备短租与转介绍 · 拍摄设备可租，也对接外部商家</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 事实陈述 -->
+  <section class="sec sec--soft">
+    <div class="wrap">
+      <p class="factline"><b>友友校园</b>是一支在校学生组成的团队：既做产品，也做线下交付和推广；六条业务线独立成线，从华中农业大学起步，已服务武汉多所高校。</p>
+    </div>
+  </section>
+
+  <!-- 商务 + 加入 CTA -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="coop">
+        <div class="coop__card">
+          <h3>商务合作</h3>
+          <p>外校合作、商家合作、校园合伙人，三种方式都开放。</p>
+          <div class="coop__price"><a class="btn btn--line btn--sm" href="#/coop">查看合作方式</a></div>
+        </div>
+        <div class="coop__card">
+          <h3>加入我们</h3>
+          <p>业务、运营、产品、推广都在招人，在校就能上手。</p>
+          <div class="coop__price"><a class="btn btn--line btn--sm" href="#/join">看看在招方向</a></div>
+        </div>
+        <div class="coop__card coop__card--app">
+          <h3>下载资料哭</h3>
+          <p>安卓安装包免费使用，扫码关注公众号领取。</p>
+          <div class="coop__price"><a class="btn btn--red btn--sm" href="#/download" data-qr>去下载</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：关于我们
+     ============================================================ -->
+<main id="view-about" class="view">
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>关于我们</span></nav>
+      <h1>关于友友校园</h1>
+      <p class="pagehead__sub">专注大学生学业与生活的校园服务平台。华中农业大学起步，服务武汉各高校，走向全国。</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap about-grid">
+      <div>
+        <p>友友校园（UUCAMPUS，又称 UU校园）是专注大学生学业与生活的校园服务平台。六条业务线覆盖资料、绩点、跑腿代购、宿舍清洁、校园优惠与设备租赁。</p>
+        <p>我们是一支在校学生组成的团队：既做产品，也做线下交付和推广。每条业务独立成线，有产品、有入口、有负责人，在本校跑通之后再复制到其他高校。</p>
+        <dl class="facts">
+          <div><dt>域名</dt><dd>uucampus.site</dd></div>
+          <div><dt>公众号</dt><dd>狮山U校通</dd></div>
+          <div><dt>起点</dt><dd>华中农业大学</dd></div>
+          <div><dt>方向</dt><dd>武汉各高校 → 全国</dd></div>
+          <div><dt>业务</dt><dd>六条业务线</dd></div>
+        </dl>
+      </div>
+      <div>
+        <div class="about-logo">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园品牌形象" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2>一所学校，一片高校，一张网</h2>
+      </div>
+      <div class="path">
+        <div class="path__item">
+          <span class="path__y">起步</span>
+          <span class="path__t">华中农业大学</span>
+          <span class="path__d">资料、清洁、校园优惠先在本校跑通。</span>
+        </div>
+        <div class="path__item path__item--now">
+          <span class="path__y">现在</span>
+          <span class="path__t">武汉各高校</span>
+          <span class="path__d">外校合作开放，业务向周边高校复制。</span>
+        </div>
+        <div class="path__item">
+          <span class="path__y">下一步</span>
+          <span class="path__t">全国高校</span>
+          <span class="path__d">以合作与合伙人的方式铺开。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：业务体系（总览）
+     ============================================================ -->
+<main id="view-biz" class="view">
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>业务体系</span></nav>
+      <h1>业务体系</h1>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="bizlist">
+        <a class="bizrow" href="#/biz/ziliao">
+          <span class="bizrow__no">01</span>
+          <span class="bizrow__name"><i></i>资料哭</span>
+          <span class="bizrow__desc">校园资料库 APP · 真题、课件、复习资料，搜一下就有</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/ujidian">
+          <span class="bizrow__no">02</span>
+          <span class="bizrow__name"><i></i>U绩点</span>
+          <span class="bizrow__desc">成绩与绩点工具 · 录入成绩单，自动算平均绩点</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/uuyouxuan">
+          <span class="bizrow__no">03</span>
+          <span class="bizrow__name"><i></i>UU优选</span>
+          <span class="bizrow__desc">跑腿代购小程序 · 超市原价代购，加少量跑腿费</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/shejie">
+          <span class="bizrow__no">04</span>
+          <span class="bizrow__name"><i></i>友友舍洁</span>
+          <span class="bizrow__desc">宿舍清洁上门服务 · 本校跑通，开放外校合作</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/youxiaotong">
+          <span class="bizrow__no">05</span>
+          <span class="bizrow__name"><i></i>狮山U校通</span>
+          <span class="bizrow__desc">校园优惠公众号 · 电话卡、校园卡、驾校、商家优惠</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+        <a class="bizrow" href="#/biz/zulin">
+          <span class="bizrow__no">06</span>
+          <span class="bizrow__name"><i></i>UU租赁</span>
+          <span class="bizrow__desc">设备短租与转介绍 · 拍摄设备可租，也对接外部商家</span>
+                    <span class="bizrow__go">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：业务详情（JS 按路由渲染）
+     ============================================================ -->
+<main id="view-detail" class="view">
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><a href="#/biz">业务体系</a><em>/</em><span id="crumbName"></span></nav>
+      <h1 id="dTitle"></h1>
+      <p class="pagehead__sub" id="dLead"></p>
+    </div>
+  </section>
+  <section class="detail">
+    <div class="wrap detail__grid">
+      <div>
+        <p class="detail__lead" id="dDesc"></p>
+        <figure class="shot" id="dShot" hidden></figure>
+        <h2>做什么</h2>
+        <ul class="pts" id="dPts"></ul>
+        <h2>当前进展</h2>
+        <div class="progress" id="dProgress"></div>
+        <div class="detail__cta" id="dCta"></div>
+      </div>
+      <aside>
+        <div class="side__box">
+          <h4>业务体系</h4>
+          <ul class="side__list" id="dSide"></ul>
+        </div>
+        <div class="side__cta">
+          <b>想一起做？</b>
+          外校合作、商家合作、校园合伙人都在开放。
+          <a href="#/coop">查看商务合作 →</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：商务合作
+     ============================================================ -->
+<main id="view-coop" class="view">
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>商务合作</span></nav>
+      <h1>商务合作</h1>
+      <p class="pagehead__sub">外校做同类业务、商家想触达学生、在校同学想接单，都有对应入口。</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="coop">
+        <div class="coop__card">
+          <span class="coop__no">01 / 外校合作</span>
+          <h3>把舍洁做到你们学校</h3>
+          <p>提供系统与运营流程，外校伙伴自主经营，我们给方法和陪跑。</p>
+          <div class="coop__price"><b>500</b><span>元 软件服务　·　1000 元 软件 + 实操陪跑</span></div>
+        </div>
+        <div class="coop__card">
+          <span class="coop__no">02 / 商家合作</span>
+          <h3>触达本校学生</h3>
+          <p>周边商家入驻、校园活动与内容投放，按约定方式结算。</p>
+          <div class="coop__price"><b>按约定</b><span>方案与报价单独沟通</span></div>
+        </div>
+        <div class="coop__card">
+          <span class="coop__no">03 / 校园合伙人</span>
+          <h3>在校内承接业务</h3>
+          <p>在校学生承接本校配送、清洁、推广等业务，按单结算。</p>
+          <div class="coop__price"><b>按单</b><span>结算透明，多劳多得</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2>四步开始合作</h2>
+      </div>
+      <div class="flow">
+        <div><em>01</em><b>公众号留言</b><span>说明想做的方向和学校</span></div>
+        <div><em>02</em><b>对齐方案</b><span>确定合作方式与档位</span></div>
+        <div><em>03</em><b>开通交付</b><span>开通系统，交接流程</span></div>
+        <div><em>04</em><b>开跑复盘</b><span>陪跑期一起看数据调整</span></div>
+      </div>
+      <p style="margin-top:20px;font-size:14px;color:var(--ink2)">公众号「狮山U校通」后台留言，说明学校与方向。</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：加入我们
+     ============================================================ -->
+<main id="view-join" class="view">
+  <section class="joinhero">
+    <img class="joinhero__bg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SScsbosWFo2tLaxyKxScDlfknih" alt="UU校园" loading="lazy" decoding="async">
+    <div class="wrap joinhero__in">
+      <div class="joinhero__txt">
+        <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>加入我们</span></nav>
+        <h1>加入友友校园</h1>
+        <p class="joinhero__sub">在校就能上手做事：业务、运营、产品、推广，想在自己学校把一条业务做起来，也可以直接谈合作。</p>
+        <a class="joinhero__pill" href="#/coop">加入我们 →</a>
+        <div class="joinhero__bar"><span>公众号</span>狮山U校通 · 后台留言报名</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="flow">
+        <div><em>01</em><b>业务负责人</b><span>带一条业务线，管产品、交付和结果</span></div>
+        <div><em>02</em><b>运营推广</b><span>做内容、社群、校园活动</span></div>
+        <div><em>03</em><b>产品开发</b><span>做 APP、小程序和工具</span></div>
+        <div><em>04</em><b>校园合伙人</b><span>在自己学校承接业务，按单结算</span></div>
+      </div>
+      <div class="join" style="margin-top:36px">
+        <div>
+          <h2>怎么联系我们</h2>
+          <p>关注公众号「狮山U校通」后台留言，说明擅长方向和想做的事；想谈外校合作/商家合作，直接去商务合作页看方式。</p>
+          <div class="hero__cta">
+            <a class="btn btn--red" href="#/coop">商务合作</a>
+            <a class="btn btn--line" href="#/download" data-qr>关注公众号</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     视图：下载
+     ============================================================ -->
+<main id="view-download" class="view">
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑"><a href="#/home">首页</a><em>/</em><span>下载资料哭</span></nav>
+      <h1>下载资料哭</h1>
+      <p class="pagehead__sub">校园资料库 APP · 安卓安装包 · 免费使用</p>
+    </div>
+  </section>
+  <section class="sec dl">
+    <div class="wrap dl__grid">
+      <div>
+        <h2>三步拿到安装包</h2>
+        <ol class="steps">
+          <li><b>1</b><span>关注公众号「狮山U校通」</span></li>
+          <li><b>2</b><span>回复「资料哭」获取安装包</span></li>
+          <li><b>3</b><span>下载安装，搜你想学的</span></li>
+        </ol>
+        <div class="dl__cta">
+          <a class="btn btn--red btn--lg" id="dlBtn" href="#/download" data-qr>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
+            下载安卓安装包
+          </a>
+          <span class="dl__note">安卓安装包，免费使用</span>
+        </div>
+      </div>
+      <div class="qr">
+        <img class="qr__img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XRSTbW0hOo6rkbxa4fFcSf3lnLd" alt="狮山U校通公众号二维码" loading="lazy" decoding="async">
+        <div>
+          <div class="qr__t">公众号：狮山U校通</div>
+          <div class="qr__d">扫码关注<br>领取安装包</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <a class="brand" href="#/home">
+          <img class="brand__logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Caflb6Jgmohfsnx6UnfcshyCnlf" alt="友友校园" loading="lazy" decoding="async">
+          <span class="brand__sub"><span class="brand__name">友友校园</span><span class="brand__en">UU校园 · UUCAMPUS</span></span>
+        </a>
+        <p class="footer__about">专注大学生学业与生活的校园服务平台。华中农业大学起步，服务武汉各高校，走向全国。</p>
+      </div>
+      <div>
+        <h4>业务体系</h4>
+        <ul>
+          <li><a href="#/biz/ziliao">资料哭</a></li>
+          <li><a href="#/biz/ujidian">U绩点</a></li>
+          <li><a href="#/biz/uuyouxuan">UU优选</a></li>
+          <li><a href="#/biz/shejie">友友舍洁</a></li>
+          <li><a href="#/biz/youxiaotong">狮山U校通</a></li>
+          <li><a href="#/biz/zulin">UU租赁</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#/about">关于我们</a></li>
+          <li><a href="#/join">加入我们</a></li>
+          <li><a href="#/coop">商务合作</a></li>
+          <li><a href="#/download">下载资料哭</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>公众号：狮山U校通</li>
+          <li>域名：uucampus.site</li>
+          <li>合作：公众号后台留言</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2026 友友校园 UUCAMPUS　保留所有权利</span>
+      <span>uucampus.site</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="公众号二维码">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XRSTbW0hOo6rkbxa4fFcSf3lnLd" alt="狮山U校通公众号二维码" decoding="async">
+    <figcaption>公众号：狮山U校通</figcaption>
+    <span>扫码关注，回复「资料哭」领安装包</span>
+  </figure>
+</div>
+
+<script>
+/* ============================================================
+   路由：hash 多视图（#/home  #/about  #/biz  #/biz/<id>  #/coop  #/join  #/download）
+   ============================================================ */
+(function(){
+  var BIZ = {
+    ziliao: {
+      no:'01', name:'资料哭', tag:'校园资料库 APP',
+      lead:'校园资料库 APP：课程真题、课件、复习资料，搜一下就有。',
+      desc:'资料哭把各门课的期末真题、课堂课件和复习资料收进一个搜索框。打开就能搜，不用再翻群聊和网盘。',
+      pts:[
+        ['期末真题','按课程整理，含答案解析'],
+        ['课堂课件','按学期、按讲次归档'],
+        ['复习提纲','按章节串重点'],
+        ['四六级资料','高频词表等备考资料']
+      ],
+      progress:'安卓安装包免费使用。<b>获取方式：</b>关注公众号「狮山U校通」，回复「资料哭」领取安装包。',
+      cta:[['下载资料哭','#/download','red']]
+    },
+    ujidian: {
+      no:'02', name:'U绩点', tag:'成绩与绩点工具',
+      lead:'录入成绩单，自动算平均绩点、学分加权，按学期对比。',
+      desc:'面向在校生的成绩与绩点工具。把每学期的成绩录进去，平均绩点、学分权重一次算清楚，保研、评奖心里有数。',
+      pts:[
+        ['成绩录入','按学期录入各科成绩'],
+        ['绩点计算','自动换算平均绩点'],
+        ['学分加权','按学分权重汇总'],
+        ['学期对比','横向看每学期变化']
+      ],
+      progress:'即将上线。上线后在公众号「狮山U校通」通知。',
+      cta:[['关注公众号','#/download','red']]
+    },
+    uuyouxuan: {
+      no:'03', name:'UU优选', tag:'校园跑腿代购小程序',
+      lead:'超市原价代购，只加少量跑腿费；打印件和资料 U 盘也能顺路送到手。',
+      desc:'校园跑腿代购小程序。想买超市的东西、取打印件，下单后有人顺路带回来；也能买到装好资料的 U 盘。',
+      pts:[
+        ['超市代购','商品按超市原价，另收少量跑腿费'],
+        ['跑腿配送','校内配送，顺路带'],
+        ['打印件顺路送','取件、送件一起办'],
+        ['预装资料 U 盘','装好资料，即插即用']
+      ],
+      progress:'即将上线。上线后在公众号「狮山U校通」通知。',
+      cta:[['关注公众号','#/download','red']]
+    },
+    shejie: {
+      no:'04', name:'友友舍洁', tag:'宿舍清洁上门服务',
+      lead:'宿舍清洁上门服务。本校已跑通，正向其他高校开放合作。',
+      desc:'友友舍洁做宿舍清洁上门服务。本校团队已经稳定接单；外校伙伴想在自己学校做，我们提供系统与运营方法，伙伴自主经营。',
+      pts:[
+        ['轻度污染卫浴组合清洁','¥38'],
+        ['重度污染卫浴组合清洁','¥58'],
+        ['本校已上线','已在小程序接单'],
+        ['外校合作','软件服务 / 软件 + 实操陪跑']
+      ],
+      progress:'已上线：小程序「友友舍洁（华中农业大学）」。外校合作两种档位：<b>500 元</b>软件服务；<b>1000 元</b>软件 + 实操陪跑。',
+      shot:{img:'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QOpXbgKLloIdmgxfdGqctohHnvg', alt:'友友舍洁小程序首页截图', cap:'友友舍洁小程序首页（华中农业大学）'},
+      cta:[['谈外校合作','#/coop','red']]
+    },
+    youxiaotong: {
+      no:'05', name:'狮山U校通', tag:'校园优惠公众号',
+      lead:'面向华农及周边高校学生的公众号：电话卡、校园卡、驾校、商家优惠。',
+      desc:'狮山U校通是友友校园的校园优惠公众号。新生办卡、报驾校、找周边商家优惠，都从这里问；也是资料哭安装包和各类合作的第一入口。',
+      pts:[
+        ['电话卡 · 校园卡','新生、老生都能办'],
+        ['驾校报名','校内咨询与报名'],
+        ['商家优惠','周边吃喝玩学折扣'],
+        ['入口属性','安装包领取、合作留言都在这里']
+      ],
+      progress:'已上线。搜索或扫码关注公众号「狮山U校通」。',
+      shot:{img:'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SKQxboqFZoTUcgxr9tlcNkI7nZc', alt:'狮山U校通公众号主页截图', cap:'公众号「狮山U校通」主页'},
+      cta:[['扫码关注公众号','#/download','red']]
+    },
+    zulin: {
+      no:'06', name:'UU租赁', tag:'设备短租与转介绍',
+      lead:'设备短租与转介绍：拍摄设备可租，也对接外部商家。',
+      desc:'UU租赁做设备短租和转介绍。拍摄设备可以按天租用；也替合作商家做转介绍，不压库存，轻资产运转。',
+      pts:[
+        ['拍摄设备短租','按天计费，用完就还'],
+        ['商家转介绍','对接外部商家，按约定分成'],
+        ['设备出租','自用设备也能租出去']
+      ],
+      progress:'已上线。有租赁需求或合作意向，可在公众号后台留言。',
+      cta:[['联系合作','#/coop','red']]
+    }
+  };
+  var ORDER = ['ziliao','ujidian','uuyouxuan','shejie','youxiaotong','zulin'];
+
+  var views = {
+    home: document.getElementById('view-home'),
+    about: document.getElementById('view-about'),
+    biz: document.getElementById('view-biz'),
+    detail: document.getElementById('view-detail'),
+    coop: document.getElementById('view-coop'),
+    join: document.getElementById('view-join'),
+    download: document.getElementById('view-download')
+  };
+  var navLinks = document.querySelectorAll('[data-nav]');
+  var headerEl = document.querySelector('.header');
+  function syncHeader(){ if(headerEl) headerEl.classList.toggle('is-solid', window.scrollY > 6); }
+  window.addEventListener('scroll', syncHeader, {passive:true});
+
+  function renderDetail(id){
+    var b = BIZ[id];
+    document.getElementById('crumbName').textContent = b.name;
+    document.getElementById('dTitle').textContent = b.name;
+    document.getElementById('dLead').textContent = b.lead;
+    document.getElementById('dDesc').textContent = b.desc;
+    var shot = document.getElementById('dShot');
+    shot.textContent = '';
+    if(b.shot){
+      var im = document.createElement('img');
+      im.src = b.shot.img;
+      im.alt = b.shot.alt;
+      im.loading = 'lazy';
+      im.decoding = 'async';
+      var cap = document.createElement('figcaption');
+      cap.textContent = b.shot.cap;
+      shot.appendChild(im);
+      shot.appendChild(cap);
+      shot.hidden = false;
+    } else {
+      shot.hidden = true;
+    }
+    var pts = '';
+    b.pts.forEach(function(p, i){
+      pts += '<li><span class="n">' + (i + 1 < 10 ? '0' + (i + 1) : (i + 1)) + '</span><span><b>' + p[0] + '</b></span><span class="d">' + p[1] + '</span></li>';
+    });
+    document.getElementById('dPts').innerHTML = pts;
+    document.getElementById('dProgress').innerHTML = b.progress;
+    var cta = '';
+    b.cta.forEach(function(c){
+      cta += '<a class="btn ' + (c[2] === 'red' ? 'btn--red' : 'btn--line') + '" href="' + c[1] + '"' + (c[1] === '#/download' ? ' data-qr' : '') + '>' + c[0] + '</a>';
+    });
+    cta += '<a class="btn btn--line" href="#/biz">返回业务体系</a>';
+    document.getElementById('dCta').innerHTML = cta;
+    var side = '';
+    ORDER.forEach(function(k){
+      var it = BIZ[k];
+      side += '<li><a class="' + (k === id ? 'on' : '') + '" href="#/biz/' + k + '">' + it.name + '<em>' + it.no + '</em></a></li>';
+    });
+    document.getElementById('dSide').innerHTML = side;
+  }
+
+  function show(route){
+    var name = route[0] || 'home';
+    var view = 'home', nav = name;
+    if(name === 'biz' && route[1] && BIZ[route[1]]){
+      view = 'detail';
+      renderDetail(route[1]);
+      document.title = BIZ[route[1]].name + ' · 友友校园 UUCAMPUS';
+    } else if(name === 'biz'){
+      view = 'biz';
+      document.title = '业务体系 · 友友校园 UUCAMPUS';
+    } else if(views[name]){
+      view = name;
+      document.title = ({home:'友友校园 UUCAMPUS · 专注大学生学业与生活的校园服务平台', about:'关于我们 · 友友校园 UUCAMPUS', coop:'商务合作 · 友友校园 UUCAMPUS', join:'加入我们 · 友友校园 UUCAMPUS', download:'下载资料哭 · 友友校园 UUCAMPUS'})[name];
+    } else {
+      name = 'home'; nav = 'home'; view = 'home';
+    }
+    Object.keys(views).forEach(function(k){ views[k].classList.toggle('is-on', k === view); });
+    navLinks.forEach(function(a){ a.classList.toggle('is-active', a.getAttribute('data-nav') === nav); });
+    try{ window.scrollTo({top:0, left:0, behavior:'instant'}); }catch(err){ window.scrollTo(0, 0); }
+    syncHeader();
+  }
+
+  function parse(){
+    var h = location.hash.replace(/^#\/?/, '');
+    return h.split('/').filter(Boolean);
+  }
+  window.addEventListener('hashchange', function(){ show(parse()); });
+  show(parse());
+
+  /* ===== 首屏：光标追光 ===== */
+  var heroEl = document.getElementById('hero');
+  if(heroEl){
+    var rafPending = false, spotX = 0, spotY = 0;
+    heroEl.addEventListener('pointermove', function(e){
+      if(e.pointerType === 'touch') return;
+      var r = heroEl.getBoundingClientRect();
+      spotX = ((e.clientX - r.left) / r.width) * 100;
+      spotY = ((e.clientY - r.top) / r.height) * 100;
+      if(rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(function(){
+        rafPending = false;
+        heroEl.style.setProperty('--mx', spotX.toFixed(1) + '%');
+        heroEl.style.setProperty('--my', spotY.toFixed(1) + '%');
+      });
+    });
+  }
+
+  /* ===== 首屏：资料哭便签可拖拽（鼠标），双击复位 ===== */
+  var stageEl = document.getElementById('stage');
+  if(stageEl && heroEl){
+    var curDx = 0, curDy = 0, lastX = 0, lastY = 0, dragId = null;
+    var setDrag = function(x, y){
+      curDx = x; curDy = y;
+      stageEl.style.setProperty('--dx', x.toFixed(1) + 'px');
+      stageEl.style.setProperty('--dy', y.toFixed(1) + 'px');
+      stageEl.classList.toggle('is-moved', !!(x || y));
+    };
+    stageEl.addEventListener('pointerdown', function(e){
+      if(e.pointerType !== 'mouse' || e.button !== 0) return;
+      if(e.target.closest && e.target.closest('.stage__reset')) return;
+      dragId = e.pointerId; lastX = e.clientX; lastY = e.clientY;
+      stageEl.classList.add('is-drag');
+      if(stageEl.setPointerCapture) stageEl.setPointerCapture(dragId);
+      e.preventDefault();
+    });
+    stageEl.addEventListener('pointermove', function(e){
+      if(dragId === null || e.pointerId !== dragId) return;
+      var nx = curDx + (e.clientX - lastX), ny = curDy + (e.clientY - lastY);
+      lastX = e.clientX; lastY = e.clientY;
+      setDrag(nx, ny);
+      var r = stageEl.getBoundingClientRect(), h = heroEl.getBoundingClientRect(), m = 8, fx = 0, fy = 0;
+      if(r.left < h.left + m) fx = h.left + m - r.left;
+      else if(r.right > h.right - m) fx = h.right - m - r.right;
+      if(r.top < h.top + m) fy = h.top + m - r.top;
+      else if(r.bottom > h.bottom - m) fy = h.bottom - m - r.bottom;
+      if(fx || fy) setDrag(curDx + fx, curDy + fy);
+    });
+    var endDrag = function(e){
+      if(dragId === null || (e && e.pointerId !== dragId)) return;
+      dragId = null;
+      stageEl.classList.remove('is-drag');
+    };
+    stageEl.addEventListener('pointerup', endDrag);
+    stageEl.addEventListener('pointercancel', endDrag);
+    stageEl.addEventListener('lostpointercapture', endDrag);
+    stageEl.addEventListener('dblclick', function(){ setDrag(0, 0); });
+    var resetBtn = stageEl.querySelector('.stage__reset');
+    if(resetBtn) resetBtn.addEventListener('click', function(e){ e.stopPropagation(); setDrag(0, 0); });
+    window.addEventListener('resize', function(){ if(curDx || curDy) setDrag(0, 0); }, {passive:true});
+  }
+
+  /* ===== 二维码放大（下载按钮直达） ===== */
+  var qrImg = document.querySelector('.qr__img');
+  var lb = document.getElementById('lightbox');
+  function openLb(){
+    if(!lb) return;
+    lb.hidden = false;
+    requestAnimationFrame(function(){ lb.classList.add('is-on'); });
+  }
+  function closeLb(){
+    if(!lb) return;
+    lb.classList.remove('is-on');
+    setTimeout(function(){ lb.hidden = true; }, 220);
+  }
+  if(lb){
+    lb.addEventListener('click', closeLb);
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !lb.hidden) closeLb(); });
+    document.addEventListener('click', function(e){
+      var t = e.target && e.target.closest ? e.target.closest('[data-qr]') : null;
+      if(!t) return;
+      e.preventDefault();
+      openLb();
+    });
+  }
+  if(qrImg && lb){
+    qrImg.addEventListener('click', openLb);
+  }
+})();
+</script>
+</body>
+</html>
