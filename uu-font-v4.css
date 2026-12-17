@@ -1,0 +1,6 @@
+/* UURound：基于寒蝉全圆体（ChillRoundF）的站点精简子集，依 SIL OFL 1.1 授权。
+   原版权：{Kosugi Maru}{Justfont}{Maoken}{ChillType} / Copyright(C)2010 MOTOYA CO.,LTD.
+   原保留字体名：ChillRoundF、ChillRoundM；本修改版已改用非保留名 UURound。
+   许可全文与版权声明：见仓库根目录 OFL.txt。 */
+@font-face{font-family:"UURound";src:url("./uu-round-400.woff2") format("woff2");font-style:normal;font-display:swap;font-weight:400;}
+@font-face{font-family:"UURound";src:url("./uu-round-700.woff2") format("woff2");font-style:normal;font-display:swap;font-weight:700;}
