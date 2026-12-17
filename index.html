@@ -18,11 +18,12 @@
 <meta property="og:image:alt" content="友友校园 UU校园">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://uucampus.site/">
-<link rel="preload" as="font" href="./uu-font-sub.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="./uu-font-700.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="./uu-font-400.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="./uu-mascot.webp" type="image/webp">
 <link rel="icon" type="image/png" href="./favicon.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-<link rel="stylesheet" href="./uu-font-v2.css">
+<link rel="stylesheet" href="./uu-font-v3.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"友友校园","alternateName":["UUCAMPUS","UU校园"],"url":"https://uucampus.site/","logo":"https://uucampus.site/uu-logo-512.jpg","description":"专注大学生学业与生活的校园服务平台，六条业务线：资料哭、U绩点、UU优选、友友舍洁、狮山U校通、UU租赁。"}
 </script>
@@ -44,8 +45,8 @@
   --line-dark:#E2D6D0;
   --shadow:0 0 0 1px rgba(29,23,22,.04),0 2px 6px rgba(29,23,22,.04),0 14px 32px rgba(29,23,22,.08);
 
-  --sans:"Kingnammm Maiyuan 2","MaokenZhuyuanTi","Yuanti SC","YouYuan","PingFang SC","Microsoft YaHei UI",sans-serif;
-  --latin:"Kingnammm Maiyuan 2","MaokenZhuyuanTi",sans-serif;
+  --sans:"ChillRoundF","PingFang SC","Microsoft YaHei UI",sans-serif;
+  --latin:"ChillRoundF","PingFang SC",sans-serif;
 
   --pad:clamp(20px,4.2vw,56px);
   --max:1180px;
@@ -60,7 +61,7 @@ img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.12}
 
 /* ---------- 顶栏 ---------- */
 .topbar{background:var(--ink);color:rgba(255,255,255,.7);font-size:12.5px}
@@ -80,7 +81,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 .brand__logo{width:46px;height:46px;flex:0 0 auto;border-radius:12px;display:block;object-fit:cover;background:var(--yellow);box-shadow:0 2px 6px rgba(29,23,22,.14);transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .brand:hover .brand__logo{transform:rotate(-6deg) scale(1.06)}
 .brand__sub{display:flex;flex-direction:column}
-.brand__name{font-size:18px;font-weight:900;line-height:1.15;letter-spacing:-.01em}
+.brand__name{font-size:18px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
 .brand__en{display:block;font-size:10px;letter-spacing:.08em;color:var(--ink2);margin-top:2px;font-weight:700}
 .menu{margin-left:4px;display:flex;align-items:center}
 .menu > li{position:relative}
@@ -127,7 +128,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 .hero__copy{position:relative;z-index:4}
 .kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--ink2);letter-spacing:.02em}
 .kicker::before{content:"";width:18px;height:2px;background:var(--red)}
-.hero h1{margin-top:18px;font-size:clamp(42px,5.6vw,84px);line-height:1.04;letter-spacing:-.02em;font-weight:900}
+.hero h1{margin-top:18px;font-size:clamp(42px,5.6vw,84px);line-height:1.04;letter-spacing:-.02em;font-weight:700}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
 .hero h1 .ln > span{display:inline-block;white-space:nowrap}
 .hero h1 em{font-style:normal;color:var(--red-ink)}
@@ -163,7 +164,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 
 /* 事实陈述 */
 .factline{font-size:clamp(19px,2.1vw,26px);font-weight:700;letter-spacing:-.01em;line-height:1.6;max-width:34em;text-wrap:pretty}
-.factline b{font-weight:900}
+.factline b{font-weight:700}
 .win{background:var(--paper);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;text-align:left}
 .win__bar{display:flex;align-items:center;gap:8px;padding:11px 15px;border-bottom:1px solid var(--line)}
 .win__dots{display:flex;gap:6px}
@@ -177,7 +178,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 .files{padding:2px 8px 8px}
 .files li{display:flex;align-items:center;gap:12px;padding:9px 8px}
 .files li + li{border-top:1px solid var(--line)}
-.file__tag{width:34px;height:34px;border-radius:9px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:900;background:var(--yellow);color:var(--ink)}
+.file__tag{width:34px;height:34px;border-radius:9px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:700;background:var(--yellow);color:var(--ink)}
 .file__tag--pdf{background:var(--red-soft);color:var(--red-dark)}
 .file__t{display:block;font-size:13.5px;font-weight:700;line-height:1.35}
 .file__d{display:block;font-size:11.5px;color:var(--ink2)}
@@ -208,12 +209,12 @@ h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.12}
 .coop__card--app{background:var(--butter);border-color:transparent}
 .coop__card p{margin-top:8px;font-size:15px;color:var(--ink2);line-height:1.7;flex:1}
 .coop__price{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;font-weight:700;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-.coop__price b{font-family:var(--latin);font-weight:900;font-size:24px;line-height:1;color:var(--red)}
+.coop__price b{font-family:var(--latin);font-weight:700;font-size:24px;line-height:1;color:var(--red)}
 .coop__price span{color:var(--ink2);font-weight:500;font-size:12.5px}
 .contact-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 20px;font-size:14px}
 .contact-row > div{display:flex;align-items:center;gap:10px;min-width:0}
 .contact-row span{flex:0 0 auto;font-size:12.5px;font-weight:700;color:var(--ink2);letter-spacing:.04em}
-.contact-link{font-family:var(--sans);font-size:15px;font-weight:800;color:var(--ink);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:baseline;gap:6px;transition:color .18s}
+.contact-link{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:baseline;gap:6px;transition:color .18s}
 .contact-link:hover{color:var(--red)}
 .contact-link em{font-style:normal;font-family:var(--sans);font-size:11px;font-weight:500;color:var(--ink2);opacity:.75}
 .contact-link.is-copied,.contact-link.is-copied em{color:var(--red)}
@@ -225,7 +226,7 @@ a.bizrow:hover{background:var(--butter)}
 .bizrow__no{font-family:var(--latin);font-size:13.5px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums;transition:color .18s}
 a.bizrow:hover .bizrow__no,a.bizrow:focus-visible .bizrow__no{color:var(--red)}
 a.bizrow:focus-visible{background:var(--butter)}
-.bizrow__name{font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.2;display:flex;align-items:center;gap:10px}
+.bizrow__name{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.2;display:flex;align-items:center;gap:10px}
 .bizrow__name i{width:4px;height:16px;border-radius:2px;background:var(--red);flex:0 0 auto}
 .bizrow__desc{font-size:15px;color:var(--ink2);line-height:1.6}
 .bizrow__go{color:var(--red);font-size:15px;justify-self:end;transition:transform .2s}
@@ -247,7 +248,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 .pts b{font-weight:700}
 .pts span.d{color:var(--ink2);font-size:14px;margin-left:auto;text-align:right}
 .progress{margin-top:14px;background:var(--butter);border-radius:16px;padding:18px 20px;font-size:14.5px;line-height:1.75;color:var(--ink)}
-.progress b{font-weight:800}
+.progress b{font-weight:700}
 .corner-hint{display:block;margin-top:10px;font-size:11.5px;line-height:1.65;color:rgba(108,97,93,.66);font-weight:500}
 .corner-hint a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .detail__cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
@@ -256,10 +257,10 @@ a.bizrow:focus-visible{background:var(--butter)}
 .side__box h4{font-size:12.5px;font-weight:700;color:var(--ink2);letter-spacing:.05em;margin-bottom:8px}
 .side__list li a{display:flex;align-items:center;justify-content:space-between;padding:8px 8px;border-radius:8px;font-size:14.5px;font-weight:500}
 .side__list li a:hover{background:var(--butter)}
-.side__list li a.on{background:var(--butter);font-weight:800}
+.side__list li a.on{background:var(--butter);font-weight:700}
 .side__list em{font-style:normal;font-size:11px;color:var(--ink2);font-family:var(--latin);margin-left:auto;padding-left:8px}
 .side__cta{margin-top:16px;background:var(--red-soft);border-radius:16px;padding:18px;font-size:13.5px;color:var(--ink);line-height:1.65}
-.side__cta b{display:block;font-size:15px;font-weight:800;margin-bottom:4px}
+.side__cta b{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
 .side__cta a{display:inline-block;margin-top:10px;font-weight:700;color:var(--red-dark)}
 
 /* ---------- 发展路径 ---------- */
@@ -267,7 +268,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 .path__item{padding:22px 24px 0 0}
 .path__item + .path__item{padding-left:24px;border-left:1px solid var(--line)}
 .path__y{font-family:var(--latin);font-size:12.5px;font-weight:700;color:var(--red);letter-spacing:.04em}
-.path__t{display:block;margin-top:8px;font-size:20px;font-weight:900;letter-spacing:-.02em}
+.path__t{display:block;margin-top:8px;font-size:20px;font-weight:700;letter-spacing:-.02em}
 .path__d{display:block;margin-top:6px;font-size:14px;color:var(--ink2);line-height:1.65}
 .path__item--now .path__y::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:7px;vertical-align:2px}
 
@@ -292,13 +293,13 @@ a.bizrow:focus-visible{background:var(--butter)}
 .dl__hash p{margin-top:6px;word-break:break-all}
 .dl__hash code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--ink)}
 .dl__tips{background:var(--paper);border-radius:20px;padding:22px 24px 20px;box-shadow:var(--shadow);min-width:min(100%,300px);max-width:340px}
-.dl__tips b{display:block;font-size:14.5px;font-weight:800;margin-bottom:8px}
+.dl__tips b{display:block;font-size:14.5px;font-weight:700;margin-bottom:8px}
 .dl__tips li{position:relative;padding-left:15px;font-size:13px;line-height:1.75;color:var(--ink2)}
 .dl__tips li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--red)}
 .qr{background:var(--paper);border-radius:20px;padding:20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow);min-width:min(100%,290px)}
 .qr__box{width:100px;height:100px;border-radius:12px;flex:0 0 auto;padding:8px;background-clip:content-box;background-image:repeating-linear-gradient(0deg,rgba(29,23,22,.18) 0 3px,transparent 3px 8px),repeating-linear-gradient(90deg,rgba(29,23,22,.18) 0 3px,transparent 3px 8px);box-shadow:inset 0 0 0 1px var(--line)}
 .qr__img{width:118px;height:118px;border-radius:12px;flex:0 0 auto;display:block;border:1px solid var(--line);object-fit:contain;background:var(--paper)}
-.qr__t{font-size:14.5px;font-weight:800;line-height:1.4}
+.qr__t{font-size:14.5px;font-weight:700;line-height:1.4}
 .qr__d{font-size:12.5px;color:var(--ink2);line-height:1.5;margin-top:2px}
 
 /* ---------- 关于 ---------- */
@@ -315,8 +316,8 @@ a.bizrow:focus-visible{background:var(--butter)}
 /* ---------- 合作流程 ---------- */
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
 .flow div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
-.flow em{font-style:normal;font-family:var(--latin);font-size:13px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
-.flow b{display:block;margin-top:6px;font-size:16.5px;font-weight:800}
+.flow em{font-style:normal;font-family:var(--latin);font-size:13px;font-weight:700;color:var(--red);font-variant-numeric:tabular-nums}
+.flow b{display:block;margin-top:6px;font-size:16.5px;font-weight:700}
 .flow span{display:block;margin-top:4px;font-size:14px;color:var(--ink2);line-height:1.6}
 
 /* ---------- 加入我们 ---------- */
@@ -333,7 +334,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 .joinhero .crumb{color:rgba(29,23,22,.72)}
 .joinhero h1{margin-top:14px;font-size:clamp(48px,7vw,96px);line-height:1.02;letter-spacing:-.01em;color:var(--paper);-webkit-text-stroke:7px var(--red);paint-order:stroke fill;text-shadow:0 5px 0 var(--red-dark)}
 .joinhero__sub{margin-top:18px;font-size:clamp(16px,1.35vw,19px);font-weight:700;color:var(--ink);line-height:1.65;max-width:26em}
-.joinhero__pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--red);color:var(--paper);font-family:var(--sans);font-size:clamp(17px,1.6vw,20px);font-weight:800;border:0;border-radius:999px;padding:14px 34px;box-shadow:0 6px 0 var(--red-dark);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.joinhero__pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--red);color:var(--paper);font-family:var(--sans);font-size:clamp(17px,1.6vw,20px);font-weight:700;border:0;border-radius:999px;padding:14px 34px;box-shadow:0 6px 0 var(--red-dark);cursor:pointer;transition:transform .15s,box-shadow .15s}
 .joinhero__pill:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--red-dark)}
 .joinhero__pic{display:none}
 .joinhero__bar{display:flex;width:fit-content;align-items:center;gap:10px;margin-top:24px;background:rgba(29,23,22,.86);color:var(--paper);border-radius:999px;padding:10px 22px;font-size:14px;font-weight:700}
@@ -366,7 +367,7 @@ a.bizrow:focus-visible{background:var(--butter)}
 .lightbox figure{background:var(--paper);border-radius:24px;padding:24px 24px 18px;text-align:center;transform:scale(.92);transition:transform .28s cubic-bezier(.22,1,.36,1)}
 .lightbox.is-on figure{transform:scale(1)}
 .lightbox img{width:min(72vw,280px);height:auto;border-radius:14px;border:1px solid var(--line)}
-.lightbox figcaption{margin-top:10px;font-size:14px;font-weight:800}
+.lightbox figcaption{margin-top:10px;font-size:14px;font-weight:700}
 .lightbox span{display:block;margin-top:2px;font-size:12.5px;color:var(--ink2)}
 .lightbox[hidden]{display:none}
 
