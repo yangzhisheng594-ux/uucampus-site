@@ -1,0 +1,7 @@
+{
+  "versionCode": 88,
+  "versionName": "0.42.1",
+  "apkUrl": "https://uucampus.site/zgy-fishing/zgy-fishing-0.42.1.apk",
+  "notes": "恢复鱼缸入口；主调回归纯白+墨黑；新增热更/强更与崩溃日志模块。",
+  "minVersionCode": 80
+}
